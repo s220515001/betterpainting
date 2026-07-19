@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "tfh.betterpainting.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PaintingEntityMixin"
+	],
+	"client": [
+		"PaintingEntityRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

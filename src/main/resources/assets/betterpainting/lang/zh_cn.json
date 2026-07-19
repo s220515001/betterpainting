@@ -1,0 +1,22 @@
+{
+  "gui.betterpainting.title": "选择画作",
+  "gui.betterpainting.transform": "旋转: %d°  镜像: %s%s",
+  "gui.betterpainting.hint": "提示: 点击预览图放置 | 变换按钮调整画作方向",
+  "gui.betterpainting.button.rotate": "↻ 旋转90°",
+  "gui.betterpainting.button.mirror_x": "↔ 水平镜像",
+  "gui.betterpainting.button.mirror_y": "↕ 垂直镜像",
+  "gui.betterpainting.button.reset": "↺ 重置",
+  "gui.betterpainting.button.cancel": "取消",
+
+  "message.betterpainting.locked": "§a画作已锁定！",
+  "message.betterpainting.unlocked": "§a画作已解锁！",
+  "message.betterpainting.already_locked": "§c这幅画已经锁定了！",
+  "message.betterpainting.not_locked": "§c这幅画没有被锁定！",
+  "message.betterpainting.data_fail": "§c数据读取失败！",
+  "message.betterpainting.invalid_variant": "§c无效的画作！",
+  "message.betterpainting.no_space": "§c空间不足，无法放置这幅画！",
+  "message.betterpainting.placed": "§a画作已放置！",
+
+  "item.betterpainting.locked": "§b[已锁定]",
+  "item.betterpainting.locked_with_name": "§b[已锁定] §7- §f%s"
+}

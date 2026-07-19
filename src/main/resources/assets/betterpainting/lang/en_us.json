@@ -1,0 +1,22 @@
+{
+  "gui.betterpainting.title": "Select Painting",
+  "gui.betterpainting.transform": "Rotation: %d°  Mirror: %s%s",
+  "gui.betterpainting.hint": "Hint: Click preview to place | Use transform buttons to adjust",
+  "gui.betterpainting.button.rotate": "↻ Rotate 90°",
+  "gui.betterpainting.button.mirror_x": "↔ Horizontal Mirror",
+  "gui.betterpainting.button.mirror_y": "↕ Vertical Mirror",
+  "gui.betterpainting.button.reset": "↺ Reset",
+  "gui.betterpainting.button.cancel": "Cancel",
+
+  "message.betterpainting.locked": "§aPainting locked!",
+  "message.betterpainting.unlocked": "§aPainting unlocked!",
+  "message.betterpainting.already_locked": "§cThis painting is already locked!",
+  "message.betterpainting.not_locked": "§cThis painting is not locked!",
+  "message.betterpainting.data_fail": "§cData read failed!",
+  "message.betterpainting.invalid_variant": "§cInvalid painting variant!",
+  "message.betterpainting.no_space": "§cNot enough space to place this painting!",
+  "message.betterpainting.placed": "§aPainting placed!",
+
+  "item.betterpainting.locked": "§b[Locked]",
+  "item.betterpainting.locked_with_name": "§b[Locked] §7- §f%s"
+}
